@@ -1,0 +1,29 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "serviceType": "Airport car rental pickup",
+  "name": "Perth Airport Car Hire",
+  "provider": {
+    "@type": "AutoRental",
+    "@id": "https://easyrentacar.com.au/#organization",
+    "name": "Easy Rent A Car"
+  },
+  "areaServed": [
+    {"@type": "Airport", "name": "Perth Airport", "iataCode": "PER"},
+    {"@type": "City", "name": "Perth", "containedInPlace": {"@type": "State", "name": "Western Australia"}}
+  ],
+  "offers": {
+    "@type": "Offer",
+    "priceCurrency": "AUD",
+    "price": "35.00",
+    "priceSpecification": {
+      "@type": "UnitPriceSpecification",
+      "price": "35.00",
+      "priceCurrency": "AUD",
+      "unitCode": "DAY",
+      "description": "Daily car hire with Perth Airport pickup at no extra charge."
+    },
+    "availability": "https://schema.org/InStock"
+  },
+  "termsOfService": "https://easyrentacar.com.au/terms-and-conditions/"
+}

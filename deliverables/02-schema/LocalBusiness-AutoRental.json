@@ -1,0 +1,96 @@
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRental",
+  "@id": "https://easyrentacar.com.au/#organization",
+  "name": "Easy Rent A Car",
+  "alternateName": "Easy Rent A Car Perth",
+  "url": "https://easyrentacar.com.au",
+  "logo": "https://easyrentacar.com.au/wp-content/uploads/2024/01/Logo1-EasyRentACar-150x63.png",
+  "image": "https://easyrentacar.com.au/wp-content/uploads/2024/01/road-trip-happy-couple-taking-selfie-in-car-1.jpg",
+  "description": "Perth's local car rental agency based in Balcatta. Short and long-term car hire, rideshare-ready vehicles, accident replacement (Right to Drive) and 24/7 breakdown support.",
+  "telephone": "+61861858222",
+  "email": "booking@easyrentacar.com.au",
+  "priceRange": "$$",
+  "currenciesAccepted": "AUD",
+  "paymentAccepted": "Cash, Credit Card, Debit Card, Bank Transfer",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "5/17 Halley Road",
+    "addressLocality": "Balcatta",
+    "addressRegion": "WA",
+    "postalCode": "6021",
+    "addressCountry": "AU"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": -31.8758,
+    "longitude": 115.8239
+  },
+  "hasMap": "https://www.google.com/maps?q=5%2F17+Halley+Road+Balcatta+WA+6021",
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "08:30",
+      "closes": "16:30"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Saturday", "Sunday"],
+      "opens": "09:00",
+      "closes": "12:00",
+      "description": "By appointment only — please call ahead."
+    }
+  ],
+  "areaServed": [
+    {"@type": "City", "name": "Perth"},
+    {"@type": "City", "name": "Balcatta"},
+    {"@type": "AdministrativeArea", "name": "Perth Metropolitan Region"},
+    {"@type": "City", "name": "Osborne Park"},
+    {"@type": "City", "name": "Gwelup"},
+    {"@type": "City", "name": "Stirling"},
+    {"@type": "City", "name": "Joondalup"},
+    {"@type": "City", "name": "Fremantle"}
+  ],
+  "sameAs": [
+    "https://www.facebook.com/easyrentacarperth",
+    "https://www.instagram.com/easyrentacar",
+    "https://www.google.com/maps?q=Easy+Rent+A+Car+Balcatta"
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "reviewCount": "50",
+    "bestRating": "5",
+    "worstRating": "1"
+  },
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "name": "Daily car hire",
+      "price": "35.00",
+      "priceCurrency": "AUD",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "35.00",
+        "priceCurrency": "AUD",
+        "unitCode": "DAY"
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "Rideshare-ready car hire",
+      "description": "Uber, Ola and DiDi approved vehicle with comprehensive insurance."
+    },
+    {
+      "@type": "Offer",
+      "name": "Right to Drive accident replacement vehicle",
+      "description": "Not-at-fault accident replacement car at no out-of-pocket cost."
+    },
+    {
+      "@type": "Offer",
+      "name": "Long-term car rental",
+      "description": "Weekly and monthly hire with discounted rates."
+    }
+  ]
+}

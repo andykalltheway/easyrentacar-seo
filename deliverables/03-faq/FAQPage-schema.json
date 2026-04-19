@@ -1,0 +1,102 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How old do I have to be to rent a car in Perth?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "At Easy Rent A Car Perth, drivers must be at least 21 years old with a full, valid driver's licence held for at least 12 months. Drivers aged 21–24 may be charged a small young driver surcharge. International drivers are welcome with a valid licence and passport."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need a credit card to rent a car in Perth?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A credit or debit card in the driver's name is required for the security bond. We also accept bank transfers for long-term rentals. Bond amounts start from $300 and are fully refunded on return of the vehicle in its original condition."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Easy Rent A Car Perth offer airport pickup?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We offer Perth Airport collection and drop-off services by appointment. Our Balcatta depot is a 20-minute drive from Perth Airport. Call (08) 6185-8222 to arrange pickup when you book."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does it cost to hire a car in Perth?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Car hire in Perth with Easy Rent A Car starts from $35 per day for a small economy vehicle. Weekly rates start from $210, and long-term hire (28+ days) is discounted further. All rates include GST, basic insurance and unlimited kilometres within the Perth metropolitan area."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is included in the rental price?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Standard inclusions are GST, basic third-party insurance, unlimited kilometres (metro Perth), 24/7 breakdown support and a pre-rental vehicle inspection. Optional extras include theft protection, reduced excess, baby seats, GPS and additional drivers."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use an Easy Rent A Car vehicle for Uber, Ola or DiDi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Our rideshare-ready fleet is approved for Uber, Ola and DiDi in Perth. Vehicles are under 10 years old, fully serviced every 10,000 km, and come with the required commercial insurance. Ask about our weekly and monthly rideshare plans."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is 'Right to Drive' and am I eligible?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "If you've been in a not-at-fault car accident in Perth, you have the legal right to a replacement vehicle at no out-of-pocket cost — paid for by the at-fault driver's insurer. Easy Rent A Car handles the paperwork and gets you back on the road, usually within 24 hours."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens if I return the car late?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A 1-hour grace period applies. After that, a late-return fee equal to a standard daily hire rate applies per extra day. If you know you'll be late, call us on (08) 6185-8222 and we can usually extend your booking at the standard rate."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I take the rental car outside Perth?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, vehicles can travel within Western Australia. Some regional areas require written approval and may have a daily distance limit. Travel to other states, or on unsealed roads, requires prior written consent. Ask at booking."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is your fuel policy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cars are provided with a full tank and should be returned full. If the tank is not returned full, a refuel fee is charged at the prevailing fuel price plus a small service fee. A receipt for the most recent refill may be requested."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you offer free cancellation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Bookings can be cancelled free of charge up to 24 hours before your scheduled pick-up. Cancellations within 24 hours of pick-up may incur a one-day rental fee."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where is Easy Rent A Car located in Perth?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Our Perth depot is at 5/17 Halley Road, Balcatta WA 6021 — 20 minutes from Perth Airport and close to Osborne Park, Stirling and Joondalup. Call (08) 6185-8222 or email booking@easyrentacar.com.au."
+      }
+    }
+  ]
+}
